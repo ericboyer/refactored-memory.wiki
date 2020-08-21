@@ -1,41 +1,42 @@
 ## Prerequisites
-- GitHub repo with source
+- GitHub repo with source code
 - OpenShift project with `BuildConfig`
-- `oc` command line interface tool
+- `oc` command-line interface tool
 
 ## Overview
 Webhooks allow developers to trigger builds automatically on each commit (i.e., merge to dev, etc.). In OpenShift, 
-this connects the source repository (e.g., GitHub, GitLab, etc.) to the `BuildConfig` object via webhook. So when we 
-refer to terms like Continuous Integration (CI), this is one of the foundational steps that enable checks throughout development. **clean up and add
-info here**
+this connects the source repository (e.g., GitHub, GitLab, etc.) to the `BuildConfig` object via webhook. So when we use terms like [Continuous Integration (CI)](https://enablement-docs.apps.ccsd4.na-1.rht-labs.com/ci-cd-cd.html#/2), this is one of the elements that help developers get feedback quickly. 
 
-> ADD high-level graphic
+![Overview](https://spiritedengineering.net/wp-content/uploads/2019/10/arch-768x311.png)
 
 ## Now let's add a webhook!
 1. Describe the `BuildConfig` object that represents the application build that we want our webhook to trigger
-    `oc describe bc <name>`
-    > ADD screen shot of terminal output
+    
+`oc describe bc <name>`
+
+> ADD screen shot of terminal output
 
 2. Add a trigger for GitHub on this `BuildConfig`:
   
-    `oc set triggers bc/<name> --from-github`
+`oc set triggers bc/<name> --from-github`
 
 3. Describe the `BuildConfig` again, only this time you should see a GitHub URL (remember this value):
   
-    `oc describe bc <name>`
+`oc describe bc <name>`
 
 4. Open GitHub repo in browser and go to the repos Settings > Webhooks and click `Add webhook`.
-    > ADD screenshot
+
+> ADD screenshot
 
 5. Grab `Secret` from `BuildConfig`:
 
-    `oc get bc <name> -o json -n <project> | jq .spec.triggers`
+`oc get bc <name> -o json -n <project> | jq .spec.triggers`
     
 6. Enter `Payload URL` and `Secret`
 
 7. Click `Add webhook`
 
-8. Verify green check next to the webhook indicating successful connection.
+8. Verify green check next to the webhook indicating a successful HTTP connection.
     
     
 *oc set triggers bc/python-builder --from-webhook -n ebo-python-builder* this may not be necessary
