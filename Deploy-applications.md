@@ -12,15 +12,21 @@ There are many, many ways to build and deploy our creations within OpenShift. In
 
 2. Create shared resources (i.e., configmap, rolebinding, etc.)
 
-   `oc process -f $REPO/src/resources/openshift/shared-template.yaml | oc -n $DEV_PROJECT create -f -`
+   ```
+   oc process -f $REPO/src/resources/openshift/shared-template.yaml | oc -n $DEV_PROJECT create -f -
+   ```
 
 3. Create resources for the backend app
 
-   `oc process -f $REPO/src/resources/openshift/backend-template.yaml -p NAMESPACE=$DEV_PROJECT | oc -n $DEV_PROJECT create -f -`
+   ```
+   oc process -f $REPO/src/resources/openshift/backend-template.yaml -p NAMESPACE=$DEV_PROJECT | oc -n $DEV_PROJECT create -f -
+   ```
 
 4. Create resources for the frontend app
 
-   `oc process -f $REPO/src/resources/openshift/frontend-template.yaml -p NAMESPACE=$DEV_PROJECT | oc -n $DEV_PROJECT create -f -`
+   ```
+   oc process -f $REPO/src/resources/openshift/frontend-template.yaml -p NAMESPACE=$DEV_PROJECT | oc -n $DEV_PROJECT create -f -
+   ```
 
 5. Verify pods
 
