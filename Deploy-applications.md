@@ -12,11 +12,11 @@ There are many, many ways to build and deploy our creations within OpenShift. In
 > Further documentation on each object can be obtained by running `oc explain <object>`; dot notion can be used to access fields (ex: `oc explain DeploymentConfig.spec.template`)
 
 ## Prerequisites
-- DEV_PROJECT is set to `refactored-memory-dev`
+- Access to OpenShift and `oc` command-line interface tool
 
 ## Deploy the application
 
-> The following commands should be invoked from the root directory of this repository
+> The value for DEV_PROJECT is set to `refactored-memory-dev` in the commands that follow.
 
 1. Create 3 projects: dev, test, and prod
 
