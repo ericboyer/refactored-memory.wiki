@@ -1,5 +1,5 @@
 ## Overview
-There are many, many ways to build and deploy our creations within OpenShift. In this example, we'll use a `Template` to define the resources required to get us up and running. Since our application in this example includes both frontend and backend, we'll have a template that defines each application and an additional template that will define shared objects between the two apps. Here's a quick rundown of the objects described within our templates:
+There are many, many ways to build and deploy our creations within OpenShift. In this example, we'll use a `Template` to define the objects required to get us up and running. Since our application in this example includes both frontend and backend, we'll have a template that defines each application and an additional template that will define shared objects between the two apps. Here's a quick rundown of the objects described within our templates:
 
 - `ImageStream` - Stores a mapping of tags to images, metadata overrides that are applied when images are tagged in a stream, and an optional reference to a container image repository on a registry.
 - `BuildConfig` - Defines a build process for new container images.
