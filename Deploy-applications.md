@@ -14,7 +14,7 @@ There are many, many ways to build and deploy our creations within OpenShift. In
 ## Prerequisites
 - Access to OpenShift and `oc` command-line interface tool
 
-## Deploy the application
+## Deploy `refactored-memory` frontend and backend applications
 
 > The value for DEV_PROJECT is set to `refactored-memory-dev` in the commands that follow.
 
