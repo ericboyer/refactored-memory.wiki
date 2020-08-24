@@ -9,6 +9,6 @@ Here are some short how-tos that you use as a starting point when building out y
 
 ## I want to...
 1. Deploy my CI/CD toolset
-2. [Deploy applications](https://github.com/ericboyer/refactored-memory/wiki/Deploy-applications)
-3.
+2. [Deploy](https://github.com/ericboyer/refactored-memory/wiki/Deploy-Applications) `refactored-memory` applications
+3. [Build Pipeline](https://github.com/ericboyer/refactored-memory/wiki/Build-Pipeline)
 4. [Trigger automated builds](https://github.com/ericboyer/refactored-memory/wiki/Add-webhook)
