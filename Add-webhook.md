@@ -12,17 +12,17 @@ this connects the source repository (e.g., GitHub, GitLab, etc.) to the `BuildCo
 ## Now let's add a webhook!
 1. Describe the `BuildConfig` object that represents the application build that we want our webhook to trigger
     
-`oc describe bc <name>`
+   `oc describe bc <name>`
 
 > ADD screen shot of terminal output
 
 2. Add a trigger for GitHub on this `BuildConfig`:
   
-`oc set triggers bc/<name> --from-github`
+   `oc set triggers bc/<name> --from-github`
 
 3. Describe the `BuildConfig` again, only this time you should see a GitHub URL (remember this value):
   
-`oc describe bc <name>`
+   `oc describe bc <name>`
 
 4. Open GitHub repo in browser and go to the repos Settings > Webhooks and click `Add webhook`.
 
@@ -30,7 +30,7 @@ this connects the source repository (e.g., GitHub, GitLab, etc.) to the `BuildCo
 
 5. Grab `Secret` from `BuildConfig`:
 
-`oc get bc <name> -o json -n <project> | jq .spec.triggers`
+   `oc get bc <name> -o json -n <project> | jq .spec.triggers`
     
 6. Enter `Payload URL` and `Secret`
 
