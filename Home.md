@@ -17,6 +17,6 @@ Kubernetes Version: v1.17.1+9d33dd3
 ## I want to...
 1. [Deploy](https://github.com/ericboyer/refactored-memory/wiki/Deploy-CICD-Toolset) `CI/CD` tools
 2. [Deploy](https://github.com/ericboyer/refactored-memory/wiki/Deploy-Applications) `refactored-memory` applications
-3. [Build](https://github.com/ericboyer/refactored-memory/wiki/Build-Pipeline) `refactored-memory` pipeline
+3. [Build](https://github.com/ericboyer/refactored-memory/wiki/Build-Pipeline) basic `refactored-memory` pipeline
 4. [Trigger](https://github.com/ericboyer/refactored-memory/wiki/Add-webhook) pipeline builds, automatically
 5. [Add](https://github.com/ericboyer/refactored-memory/wiki/Deploy-CICD-Toolset) stages to `refactored-memory` pipeline
