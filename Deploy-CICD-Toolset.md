@@ -1,10 +1,12 @@
 ## Overview
-We have a lot of options here in regards to deploying our toolset on OpenShift. Hopefully, you've walked thru the [Manual Menace](https://github.com/rht-ccsd/enablement-docs/tree/master/exercises/1-the-manual-menace). This approach uses a slightly outdated method of deployment using the OpenShift Applier to automate tool deployment. In this exercise, we'll use `helm` to bootstrap our `CI/CD` toolset using charts from [redhat-cop](https://github.com/redhat-cop/helm-charts).
+We have a lot of options here in regards to deploying our toolset on OpenShift. Hopefully, you've walked thru the [Manual Menace](https://github.com/rht-ccsd/enablement-docs/tree/master/exercises/1-the-manual-menace). This approach uses a slightly outdated method of deployment using the OpenShift Applier to automate tool deployment. In this exercise, we'll use `helm` to bootstrap our `CI/CD` toolset using charts from [redhat-cop](https://github.com/redhat-cop/helm-charts). 
+
+> Add **big picture**
 
 ## Prerequisites
 - `helm` command-line interface tool (3.3.0)
 
-## Step-by-step
+## Install CI/CD tools (i.e., Jenkins, Nexus, Sonarqube, etc)
 1. Add the Red Hat Community of Practice helm repository:
 
 ```
