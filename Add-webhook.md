@@ -1,13 +1,11 @@
-## Prerequisites
-- GitHub repo with source code
-- OpenShift project with `BuildConfig`
-- `oc` command-line interface tool
-
 ## Overview
 Webhooks allow developers to trigger builds automatically on each commit (i.e., merge to dev, etc.). In OpenShift, 
 this connects the source repository (e.g., GitHub, GitLab, etc.) to the `BuildConfig` object via webhook. So when we use terms like [Continuous Integration (CI)](https://enablement-docs.apps.ccsd4.na-1.rht-labs.com/ci-cd-cd.html#/2), this is one of the elements that help developers get feedback quickly. 
 
 ![Overview](https://spiritedengineering.net/wp-content/uploads/2019/10/arch-768x311.png)
+
+## Prerequisites
+- OpenShift project with `BuildConfig`
 
 ## Now let's add a webhook!
 1. Describe the `BuildConfig` object that represents the application build that we want our webhook to trigger
