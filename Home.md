@@ -2,6 +2,8 @@ Welcome.
 
 Here are some short how-tos that you use as a starting point when building out your (Jenkins) pipeline(s) in OpenShift. These brief demos are meant to be followed in order. You are encouraged to follow along on your own cluster or locally with [CodeReady Containers](https://developers.redhat.com/products/codeready-containers/overview).
 
+> Insert **big picture**
+
 ## Prerequisites
 - OpenShift CLI `oc` (4.4.x) (insert link to installation instructions here)
 - OpenShift 4.4+
