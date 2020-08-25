@@ -9,15 +9,15 @@ We have a lot of options here in regards to deploying our toolset on OpenShift. 
 ## Install CI/CD tools (i.e., Jenkins, Nexus, Sonarqube, etc)
 1. Add the Red Hat Community of Practice helm repository:
 
-```
+   ```
    helm repo add redhat-cop https://redhat-cop.github.io/helm-charts
-```
+   ```
 
 2. Install Jenkins, and update git password (if applicable) in jenkins/values.yaml:
 
-```
+   ```
    helm template -f jenkins/values.yaml jenkins | oc apply -f - -n ${cicd-project} 
-```
+   ```
 
 3. Install SonarQube:
 
@@ -27,9 +27,9 @@ We have a lot of options here in regards to deploying our toolset on OpenShift. 
   
 4. Install Nexus:
 
-```
+   ```
    helm install nexus redhat-cop/sonatype-nexus -n ${cicd-project}
-```
+   ```
 
 5. Configure Nexus:
 - Update admin password (optional)
