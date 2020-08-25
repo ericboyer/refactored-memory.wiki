@@ -21,9 +21,9 @@ We have a lot of options here in regards to deploying our toolset on OpenShift. 
 
 3. Install SonarQube:
 
-```
+   ```
    helm install sonarqube redhat-cop/sonarqube -n ${cicd-project}
-```
+   ```
   
 4. Install Nexus:
 
