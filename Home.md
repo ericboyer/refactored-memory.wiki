@@ -1,6 +1,6 @@
 Welcome. 
 
-Here are some short how-tos that you use as a starting point when building out your (Jenkins) pipeline(s) in OpenShift. These brief demos are meant to be followed in order. You are encouraged to follow along on your own cluster or locally with [CodeReady Containers](https://developers.redhat.com/products/codeready-containers/overview).
+Here are some short how-tos that you can use as a starting point when building out your (Jenkins) pipeline(s) in OpenShift. These brief demos are meant to be followed in order. You are encouraged to follow along on your own cluster or locally with [CodeReady Containers](https://developers.redhat.com/products/codeready-containers/overview).
 
 > Insert **big picture**
 
