@@ -50,7 +50,8 @@ There are many, many ways to build and deploy our creations within OpenShift. In
 5. Rollout latest deployment config
 
    ```
-   oc rollout latest refactored-memory-{backend,frontend} -n $DEV_PROJECT
+   oc rollout latest refactored-memory-backend -n $DEV_PROJECT
+   oc rollout latest refactored-memory-frontend -n $DEV_PROJECT
    ```
 
 6. Verify pods
