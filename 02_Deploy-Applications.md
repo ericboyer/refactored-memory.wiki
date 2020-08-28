@@ -13,15 +13,16 @@ There are many, many ways to build and deploy our creations within OpenShift. In
 
 ## Prerequisites
 - Access to OpenShift and `oc` command-line interface tool
+- Export shell environment variable DEV_PROJECT=refactored-memory-dev
 
 ## Deploy frontend and backend applications
-
-> The value for DEV_PROJECT is set to `refactored-memory-dev` in the commands that follow.
 
 1. Create 3 projects: dev, test, and prod
 
    ```
-   oc new-project refactored-memory{,-dev,-test}
+   oc new-project refactored-memory-dev
+   oc new-project refactored-memory-test
+   oc new-project refactored-memory-prod
    ```
 
 2. Create shared resources (i.e., configmap, rolebinding, etc.)
