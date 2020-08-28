@@ -47,7 +47,7 @@ There are many, many ways to build and deploy our creations within OpenShift. In
       | oc -n $DEV_PROJECT create -f -
    ```
 
-5. Rollout latest deployment config
+5. Rollout latest deployment configuration(s)
 
    ```
    oc rollout latest refactored-memory-backend -n $DEV_PROJECT
