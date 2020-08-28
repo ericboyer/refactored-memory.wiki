@@ -47,7 +47,13 @@ There are many, many ways to build and deploy our creations within OpenShift. In
       | oc -n $DEV_PROJECT create -f -
    ```
 
-5. Verify pods
+5. Rollout latest deployment config
+
+   ```
+   oc rollout latest refactored-memory-{backend,frontend} -n $DEV_PROJECT
+   ```
+
+6. Verify pods
 
    ```
    oc get pods -n $DEV_PROJECT
