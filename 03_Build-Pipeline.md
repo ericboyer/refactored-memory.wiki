@@ -10,10 +10,13 @@ The initial cut of this pipeline includes the following tasks:
 - Deploy each application in OpenShift
 
 ## Prerequisites
+- [CI/CD toolset](https://github.com/ericboyer/refactored-memory/wiki/01_Deploy-CICD-Toolset) is deployed
+- [Application](https://github.com/ericboyer/refactored-memory/wiki/02_Deploy-Applications) is deployed
+- `$CICD_PROJECT` environment variable is set to your CI/CD tools project
 
 ## Build an initial pipeline
 
-1. Create `BuildConfig` with strategy=pipeline
+1. Create `BuildConfig` with `pipeline` strategy
 
    ```
    oc create -n $CICD_PROJECT -f <(
@@ -32,9 +35,15 @@ The initial cut of this pipeline includes the following tasks:
           type: Git
         strategy:
           jenkinsPipelineStrategy:
-            jenkinsfile: |-
-
+            jenkinsfilePath: src/resources/pipeline/Jenkinsfile
           type: JenkinsPipeline
    ")
    ```
 
+2. Open Jenkins and login using your OpenShift credentials. Use the following command to get the correct URL
+
+   ```
+   oc get route -n $CICD_PROJECT | grep jenkins | awk '{print $2}'
+   ```
+
+3. 
