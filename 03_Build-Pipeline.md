@@ -46,4 +46,9 @@ The initial cut of this pipeline includes the following tasks:
    oc get route -n $CICD_PROJECT | grep jenkins | awk '{print $2}'
    ```
 
-3. 
+3. Start the pipeline build
+
+   ```
+   oc start-build refactored-memory -n $CICD_PROJECT
+   ```
+
