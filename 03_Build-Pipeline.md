@@ -9,6 +9,8 @@ The initial cut of this pipeline includes the following tasks:
 - Build a container for each application
 - Deploy each application in OpenShift
 
+![Full Pipeline](https://github.com/ericboyer/refactored-memory/blob/master/images/pipeline_1.png)
+
 ## Prerequisites
 - [CI/CD toolset](https://github.com/ericboyer/refactored-memory/wiki/01_Deploy-CICD-Toolset) is deployed
 - [Application](https://github.com/ericboyer/refactored-memory/wiki/02_Deploy-Applications) is deployed
