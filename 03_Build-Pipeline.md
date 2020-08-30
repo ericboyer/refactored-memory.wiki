@@ -40,7 +40,7 @@ The initial cut of this pipeline includes the following tasks:
    ")
    ```
 
-2. Open Jenkins and login using your OpenShift credentials. Use the following command to get the correct URL
+2. Open Jenkins in a browser and login using your OpenShift credentials. Use the following command to get the URL to your Jenkins:
 
    ```
    oc get route -n $CICD_PROJECT | grep jenkins | awk '{print $2}'
