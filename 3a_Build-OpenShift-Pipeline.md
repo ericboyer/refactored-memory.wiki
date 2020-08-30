@@ -1,0 +1,1 @@
+Produce similar pipeline using OCP 4.4's new [pipeline](https://github.com/openshift/pipelines-tutorial/) feature
