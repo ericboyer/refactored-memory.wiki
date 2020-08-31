@@ -69,6 +69,7 @@ The initial cut of this pipeline includes the following tasks:
 - Add webhook to trigger pipeline build on commit
 - Add static scanning (sonarqube)
 - Add integration testing (robotframework)
+- Promote to `test` and eventually to `production`
 - And more ...
 
 ## References
