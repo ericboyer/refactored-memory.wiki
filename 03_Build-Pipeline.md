@@ -8,8 +8,10 @@ The initial cut of this pipeline includes the following tasks:
 - Run unit tests
 - Archive distribution in PyPI (hosted in our Nexus deployed as part of our CI/CD tooling)
 - Tag source repository
+- Static source analysis [TODO]
 - Build a container for each application
 - Deploy each application in OpenShift
+- Integration testing [TODO]
 
 ![Full Pipeline](https://github.com/ericboyer/refactored-memory/blob/master/images/pipeline_1.png)
 
