@@ -12,7 +12,7 @@ this connects the source repository (e.g., GitHub, GitLab, etc.) to the `BuildCo
     
    `oc describe bc <name>`
 
-![bc describe](https://github.com/ericboyer/refactored-memory/)
+![bc describe](https://github.com/ericboyer/refactored-memory/blob/master/images/bc-describe.png)
 
 2. Add a trigger for GitHub on this `BuildConfig`:
   
@@ -22,9 +22,11 @@ this connects the source repository (e.g., GitHub, GitLab, etc.) to the `BuildCo
   
    `oc describe bc <name>`
 
+![bc describe hook](https://github.com/ericboyer/refactored-memory/blob/master/images/bc-describe-hook.png)
+
 4. Open GitHub repo in browser and go to the repos Settings > Webhooks and click `Add webhook`.
 
-> ADD screenshot
+![screenshot add hook](https://github.com/ericboyer/refactored-memory/blob/master/images/add-webhook.png)
 
 5. Grab `Secret` from `BuildConfig`:
 
