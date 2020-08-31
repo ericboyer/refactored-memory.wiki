@@ -31,6 +31,8 @@ this connects the source repository (e.g., GitHub, GitLab, etc.) to the `BuildCo
 5. Grab `Secret` from `BuildConfig`:
 
    `oc get bc <name> -o json -n <project> | jq .spec.triggers`
+
+![add hook secret](https://github.com/ericboyer/refactored-memory/blob/master/images/webhook-secret.png)
     
 6. Enter `Payload URL` and `Secret`
 
