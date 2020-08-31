@@ -1,6 +1,8 @@
 ## Overview
 A CI/CD pipeline helps automate the software delivery process. In this example, we'll create a CI/CD pipeline that produces 2 applications - `refactored-memory-frontend` and `refactored-memory-backend`. Both applications are Python-based and packaged as a [wheel](https://pythonwheels.com). The `refactored-memory` wheel will be installed in a Python 3.8 variant of a Red Hat UBI (Universal Base Image) and deployed to OpenShift under the `refactored-memory-dev` project. 
 
+![Full Pipeline](https://github.com/ericboyer/refactored-memory/blob/master/images/pipeline_1.png)
+
 The initial cut of this pipeline includes the following tasks:
 - Build Python source and binary distribution (i.e., wheel)
 - Run unit tests
@@ -9,7 +11,7 @@ The initial cut of this pipeline includes the following tasks:
 - Build a container for each application
 - Deploy each application in OpenShift
 
-![Full Pipeline](https://github.com/ericboyer/refactored-memory/blob/master/images/pipeline_1.png)
+![Big Picture](https://github.com/ericboyer/refactored-memory/blob/master/images/initial-pipeline.png)
 
 ## Prerequisites
 - [CI/CD toolset](https://github.com/ericboyer/refactored-memory/wiki/01_Deploy-CICD-Toolset) is deployed
