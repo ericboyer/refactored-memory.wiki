@@ -65,6 +65,7 @@ The initial cut of this pipeline includes the following tasks:
 5. Walk-through the steps involved in this pipeline and reference the big picture above.
 
 6. Discussion of what comes next.
+- Enable Jenkins multi-branch pipeline(s)
 - Add webhook to trigger pipeline build on commit
 - Add static scanning (sonarqube)
 - Add integration testing (robotframework)
