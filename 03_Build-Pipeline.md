@@ -54,3 +54,10 @@ The initial cut of this pipeline includes the following tasks:
    oc start-build refactored-memory -n $CICD_PROJECT
    ```
 
+4. Observe how OpenShift manages pipeline build workloads (i.e., build, `build-pod`, etc.)
+
+   ```
+   oc get pods -n $CICD_PROJECT --watch
+   ```
+
+5. Walk-through the steps involved in this pipeline and reference the big picture.
