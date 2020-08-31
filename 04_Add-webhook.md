@@ -12,7 +12,7 @@ this connects the source repository (e.g., GitHub, GitLab, etc.) to the `BuildCo
     
    `oc describe bc <name>`
 
-> ADD screen shot of terminal output
+![bc describe](https://github.com/ericboyer/refactored-memory/)
 
 2. Add a trigger for GitHub on this `BuildConfig`:
   
