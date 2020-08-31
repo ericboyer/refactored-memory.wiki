@@ -61,3 +61,6 @@ The initial cut of this pipeline includes the following tasks:
    ```
 
 5. Walk-through the steps involved in this pipeline and reference the big picture.
+
+## References
+- Jenkins' directive-generator https://${JENKINS_ROUTE}/directive-generator/
