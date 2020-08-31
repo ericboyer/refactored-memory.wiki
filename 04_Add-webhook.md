@@ -39,6 +39,8 @@ this connects the source repository (e.g., GitHub, GitLab, etc.) to the `BuildCo
 7. Click `Add webhook`
 
 8. Verify green check next to the webhook indicating a successful HTTP connection.
+
+![success](https://github.com/ericboyer/refactored-memory/blob/master/images/webhook-success.png)
     
     
 *oc set triggers bc/python-builder --from-webhook -n ebo-python-builder* this may not be necessary
