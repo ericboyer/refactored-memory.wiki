@@ -48,14 +48,20 @@ There are many, many ways to build and deploy our creations within OpenShift. In
       | oc -n $DEV_PROJECT create -f -
    ```
 
-5. Rollout latest deployment configuration(s)
+5. Wait for `refactored-memory-backend-n-build` and `refactored-memory-frontend-n-build` pods to transition to `Completed`
+
+   ```
+   oc get pods --watch -n $DEV_PROJECT
+   ```
+
+6. Rollout latest deployment configuration(s)
 
    ```
    oc rollout latest refactored-memory-backend -n $DEV_PROJECT
    oc rollout latest refactored-memory-frontend -n $DEV_PROJECT
    ```
 
-6. Verify pod status is "Running"
+7. Verify pod status is "Running"
 
    ```
    oc get pods -n $DEV_PROJECT --watch
