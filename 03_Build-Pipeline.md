@@ -69,6 +69,7 @@ The initial cut of this pipeline includes the following tasks:
    ```
    export FRONTEND_URL=$(oc get route -n $DEV_PROJECT | grep frontend | awk '{print $2}')
    curl "http://${FRONTEND_URL}/hello?name=World"
+   curl "http://${FRONTEND_URL}/text?value=Hi"
    ```
 
 6. Walk-through the steps involved in this pipeline and reference the big picture above.
