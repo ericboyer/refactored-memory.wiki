@@ -64,9 +64,15 @@ The initial cut of this pipeline includes the following tasks:
    oc get pods -n $CICD_PROJECT --watch
    ```
 
-5. Walk-through the steps involved in this pipeline and reference the big picture above.
+5. Run a quick check on the app
 
-6. Discussion of what comes next.
+   ```
+   curl -v "http://refactored-memory-frontend-refactored-memory-dev.apps.ccsd4.na-1.rht-labs.com/hello?name=World"
+   ```
+
+6. Walk-through the steps involved in this pipeline and reference the big picture above.
+
+7. Discussion of what comes next.
 - Enable Jenkins multi-branch pipeline(s)
 - Add webhook to trigger pipeline build on commit
 - Add static scanning (sonarqube)
