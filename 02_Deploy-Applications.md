@@ -11,6 +11,8 @@ There are many, many ways to build and deploy our creations within OpenShift. In
 
 > Further documentation on each object can be obtained by running `oc explain <object>`; dot notion can be used to access fields (ex: `oc explain DeploymentConfig.spec.template`)
 
+![Big Picture](https://github.com/ericboyer/refactored-memory/blob/master/images/initial-pipeline.png)
+
 ## Prerequisites
 - Access to OpenShift and `oc` command-line interface tool
 - Export shell environment variable DEV_PROJECT=refactored-memory-dev
