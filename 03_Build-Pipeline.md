@@ -67,7 +67,8 @@ The initial cut of this pipeline includes the following tasks:
 5. Run a quick check on the app
 
    ```
-   curl -v "http://refactored-memory-frontend-refactored-memory-dev.apps.ccsd4.na-1.rht-labs.com/hello?name=World"
+   export FRONTEND_URL=$(oc get route -n $DEV_PROJECT | grep frontend | awk '{print $2}')
+   curl "http://${FRONTEND_URL}/hello?name=World"
    ```
 
 6. Walk-through the steps involved in this pipeline and reference the big picture above.
