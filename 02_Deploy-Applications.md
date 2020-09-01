@@ -48,7 +48,7 @@ There are many, many ways to build and deploy our creations within OpenShift. In
       | oc -n $DEV_PROJECT create -f -
    ```
 
-5. Wait for `refactored-memory-backend-n-build` and `refactored-memory-frontend-n-build` pods to transition to `Completed`
+5. Wait for **refactored-memory-backend-n-build** and **refactored-memory-frontend-n-build** pods to transition to `Completed`
 
    ```
    oc get pods --watch -n $DEV_PROJECT
