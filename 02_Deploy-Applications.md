@@ -55,8 +55,8 @@ There are many, many ways to build and deploy our creations within OpenShift. In
    oc rollout latest refactored-memory-frontend -n $DEV_PROJECT
    ```
 
-6. Verify pods
+6. Verify pod status is "Running"
 
    ```
-   oc get pods -n $DEV_PROJECT
+   oc get pods -n $DEV_PROJECT --watch
    ```
