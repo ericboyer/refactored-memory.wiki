@@ -49,7 +49,7 @@ PyLint and SonarQube will be used for static code analysis.
 - Server URL: $SERVER_URL
 - Server authentication token: get this value from SonarQube
 
-![sonarqube-server](https://github.com/ericboyer/refactored-memory/blob/master/images/sonarqube-server.png)
+![sonarqube-server](https://github.com/ericboyer/refactored-memory/blob/dev/images/sonarqube-server.png)
 
 4. Add pipeline snippet to Jenkinsfile
     ```
