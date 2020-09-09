@@ -53,7 +53,7 @@ PyLint and SonarQube will be used for static code analysis.
 
 4. Add pipeline snippet to Jenkinsfile
     ```
-    stage('Static Analysis (sonarqube)') {
+    stage('Static Analysis') {
         environment {
             scannerHome = tool name: 'sonarqube-scanner', type: 'hudson.plugins.sonar.SonarRunnerInstallation'
             pylintReportPath = "pylint-report"
